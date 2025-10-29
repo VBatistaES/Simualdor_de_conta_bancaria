@@ -47,7 +47,7 @@ cd SimuladorContaBancaria
 Execute o programa no terminal:
 
 ```bash
-php app.php
+php Caixa.php
 ```
 
 ---
@@ -89,7 +89,7 @@ O valor mínimo para depósito é de R$100,00.
 ## 📂 Estrutura do projeto
 
 📦 SimuladorContaBancaria
-┣ 📜 app.php # Código principal
+┣ 📜 Caixa.php # Código principal
 ┗ 📜 README.md
 
 ---
